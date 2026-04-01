@@ -55,7 +55,7 @@ export default function LegendaryAnniversary() {
               className="absolute text-red-700 text-xl whitespace-nowrap"
               initial={{
                 y: "100vh",
-                x: Math.random() * window.innerWidth,
+                x: Math.random() * 100 + "vw",
                 opacity: 0,
               }}
               animate={{
